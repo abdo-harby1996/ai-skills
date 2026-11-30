@@ -1,10 +1,10 @@
-# Abdo AI — AI Skills, Tips & News
+# AI Pulse — AI Skills, Tips & News
 
-Companion repo for the **Abdo AI** YouTube channel. Every skill explained in a video is documented here, in Arabic and English.
+Companion repo for the **AI Pulse** YouTube channel. Every skill explained in a video is documented here, in Arabic and English.
 
-مستودع مرافق لقناة **Abdo AI** على يوتيوب. كل مهارة أو أداة بنشرحها في فيديو بتتوثّق هنا، بالعربي والإنجليزي.
+مستودع مرافق لقناة **AI Pulse — نبض الذكاء** على يوتيوب. كل مهارة أو أداة بنشرحها في فيديو بتتوثّق هنا، بالعربي والإنجليزي.
 
-- YouTube: [@abdoai_daily](https://www.youtube.com/@abdoai_daily)
+- YouTube: [@aipulseeg](https://www.youtube.com/@aipulseeg)
 
 ## What's inside / إيه اللي جوه
 
