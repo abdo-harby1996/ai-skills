@@ -1,2 +1,34 @@
-# ai-skills
-AI news, tips and skills explained daily - bilingual (Arabic / English). Companion repo for the Abdo AI YouTube channel.
+# Abdo AI — AI Skills, Tips & News
+
+Companion repo for the **Abdo AI** YouTube channel. Every skill explained in a video is documented here, in Arabic and English.
+
+مستودع مرافق لقناة **Abdo AI** على يوتيوب. كل مهارة أو أداة بنشرحها في فيديو بتتوثّق هنا، بالعربي والإنجليزي.
+
+- YouTube: [@abdoai_daily](https://www.youtube.com/@abdoai_daily)
+
+## What's inside / إيه اللي جوه
+
+| Folder | Contents |
+| --- | --- |
+| [`skills/`](skills/) | One folder per skill: what it does, step by step, the exact prompts, and a worked example |
+| [`skills/_template/`](skills/_template/) | Copy this to add a new skill entry |
+
+## Skills / المهارات
+
+| # | Skill | Video |
+| --- | --- | --- |
+| — | First episode coming soon / أول حلقة قريبًا | — |
+
+## How to use / طريقة الاستخدام
+
+1. Open the skill folder you want.
+2. Copy the prompts into your AI tool (ChatGPT, Claude, Gemini, Cursor, ...).
+3. Replace anything in `[brackets]` with your own context.
+
+١. افتح فولدر المهارة اللي عايزها.
+٢. انسخ البرومبت في الأداة اللي بتستخدمها.
+٣. غيّر اللي بين `[الأقواس]` حسب حالتك.
+
+## Suggestions / اقتراحات
+
+Found a prompt that works better, or a step that no longer works? Open an issue.
