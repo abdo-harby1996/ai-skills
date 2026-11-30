@@ -17,7 +17,7 @@ Companion repo for the **AI Pulse** YouTube channel. Every skill explained in a 
 
 | # | Skill | Video |
 | --- | --- | --- |
-| — | First episode coming soon / أول حلقة قريبًا | — |
+| 1 | [The 5 parts of a good prompt / الأجزاء الخمسة للبرومبت المحترف](skills/01-prompt-5-parts/) | [AR](https://youtu.be/NMVy93_SeMs) · [EN](https://youtu.be/yiV4HZQ86A8) |
 
 ## How to use / طريقة الاستخدام
 
